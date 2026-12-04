@@ -119,6 +119,30 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10p
 .burger{display:block}nav ul{position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;padding:12px 20px 20px;background:#071a33;border-bottom:1px solid rgba(255,255,255,.1);display:none}
 nav ul.open{display:flex}nav li{width:100%;padding:11px 0}section{padding:64px 0}.fg{grid-template-columns:1fr}form,.cc{padding:24px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.hero{position:relative}.hg{position:relative;z-index:1}
+.orb{position:absolute;border-radius:50%;pointer-events:none;background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.55),rgba(18,194,179,.35) 35%,rgba(29,111,232,.15) 70%,transparent 72%);animation:fy2 9s ease-in-out infinite}
+.o1{width:120px;height:120px;top:12%;left:46%}.o2{width:70px;height:70px;bottom:10%;left:6%;animation-delay:-3s}.o3{width:46px;height:46px;top:20%;left:3%;animation-delay:-5s}
+@keyframes fy2{50%{transform:translateY(-26px) scale(1.06)}}
+.vis{perspective:1100px}
+.stage{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(8deg) rotateY(-12deg);animation:sway 8s ease-in-out infinite alternate;transition:transform .15s}
+.stage.ctl{animation:none}
+@keyframes sway{to{transform:rotateX(2deg) rotateY(12deg)}}
+.stage .core{transform:translateZ(40px)}
+.disc{position:absolute;left:50%;top:50%;width:300px;height:300px;margin:-150px;border-radius:50%;background:radial-gradient(circle,rgba(18,194,179,.55),transparent 70%);transform:translateZ(-80px)}
+.ring{position:absolute;left:50%;top:50%;width:380px;height:380px;margin:-190px;border-radius:50%;border:2px solid rgba(111,177,255,.45);transform:translateZ(10px) rotateX(72deg);transform-style:preserve-3d;animation:spin 14s linear infinite}
+.ring i{position:absolute;top:-8px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--teal);box-shadow:0 0 18px var(--teal)}
+@keyframes spin{to{transform:translateZ(10px) rotateX(72deg) rotateZ(360deg)}}
+.fl{transform:translateZ(var(--z,100px));animation-name:fz;box-shadow:0 24px 40px rgba(0,0,0,.35)}
+.f1{--z:120px}.f2{--z:150px}.f3{--z:90px}
+@keyframes fz{50%{transform:translateZ(var(--z)) translateY(-14px)}}
+.card,.w,.photo{transform-style:preserve-3d;will-change:transform}
+.card .ic,.w .ic{transform:translateZ(38px);box-shadow:0 14px 24px rgba(18,194,179,.35)}
+.card h3{transform:translateZ(22px)}.card .acts{transform:translateZ(26px)}
+.b1{box-shadow:0 5px 0 #0e5aa8,0 14px 26px rgba(18,194,179,.35)}.bw{box-shadow:0 5px 0 #17a04c,0 14px 26px rgba(37,211,102,.3)}
+.b1:active{transform:translateY(4px);box-shadow:0 1px 0 #0e5aa8}.bw:active{transform:translateY(4px);box-shadow:0 1px 0 #17a04c}
+.dv a{color:var(--teal);font-weight:600;text-decoration:underline;text-underline-offset:3px}.dv a:hover{color:#fff}
+.cp .dv{flex-basis:100%;text-align:center;margin-top:10px;padding-top:14px;border-top:1px solid rgba(255,255,255,.08)}
+@media (max-width:900px){.ring{width:300px;height:300px;margin:-150px}.disc{width:240px;height:240px;margin:-120px}.f1{--z:70px}.f2{--z:90px}.f3{--z:60px}}
 </style>
 </head>
 <body>
@@ -133,6 +157,7 @@ nav ul.open{display:flex}nav li{width:100%;padding:11px 0}section{padding:64px 0
 
 <main>
 <section class="hero" id="home" style="padding-top:84px">
+<i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i>
 <div class="wrap hg">
 <div>
 <span class="pill">🛡️ Insurance &amp; RO Water Purification</span>
@@ -141,7 +166,7 @@ nav ul.open{display:flex}nav li{width:100%;padding:11px 0}section{padding:64px 0
 <div class="cta"><a class="btn b1" href="#insurance">Explore Insurance Services</a><a class="btn b2" href="#ro">Explore RO Products</a></div>
 <div class="tags"><span>Multiple services, one place</span><span>Personal assistance</span><span>Quick WhatsApp replies</span></div>
 </div>
-<div class="vis" aria-hidden="true">
+<div class="vis" aria-hidden="true"><div class="stage"><div class="disc"></div><div class="ring"><i></i></div>
 <div class="core"><svg viewBox="0 0 300 320"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d6fe8"/><stop offset="1" stop-color="#12c2b3"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#bff5ef" stop-opacity=".85"/></linearGradient></defs>
 <path d="M150 14l118 44v90c0 80-50 134-118 160C82 282 32 228 32 148V58z" fill="url(#g1)"/>
 <path d="M150 34l100 38v76c0 66-41 112-100 134-59-22-100-68-100-134V72z" fill="rgba(7,26,51,.35)" stroke="rgba(255,255,255,.35)" stroke-width="2"/>
@@ -149,7 +174,7 @@ nav ul.open{display:flex}nav li{width:100%;padding:11px 0}section{padding:64px 0
 <path d="M126 184l18 18 32-38" fill="none" stroke="#0a2a52" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 <div class="fl glass f1"><svg class="i" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>Health &amp; Life Cover</div>
 <div class="fl glass f2"><svg class="i" viewBox="0 0 24 24"><path d="M12 3s6 6.500 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/></svg>Domestic &amp; Commercial RO</div>
-<div class="fl glass f3"><svg class="i" viewBox="0 0 24 24"><path d="M3 13l2-6h14l2 6v4H3zM7 17v2M17 17v2"/></svg>Vehicle Insurance</div>
+<div class="fl glass f3"><svg class="i" viewBox="0 0 24 24"><path d="M3 13l2-6h14l2 6v4H3zM7 17v2M17 17v2"/></svg>Vehicle Insurance</div></div>
 </div>
 </div>
 </section>
@@ -196,7 +221,7 @@ nav ul.open{display:flex}nav li{width:100%;padding:11px 0}section{padding:64px 0
 <div class="fgr"><div><h3>Nawab Care &amp; Cover</h3><p style="margin:0">Protecting Your Future. Purifying Your Life.</p></div>
 <ul><li><a href="#home">Home</a></li><li><a href="#insurance">Insurance</a></li><li><a href="#ro">RO Products</a></li><li><a href="#about">About Us</a></li><li><a href="#contact">Contact Us</a></li><li><a href="#privacy">Privacy Policy</a></li></ul></div>
 <div class="priv" id="privacy"><h4>Privacy Policy</h4><p>This website does not store your details. When you submit the enquiry form, the information you enter is placed into a WhatsApp message on your own device, and is shared only if you choose to send it. We use your details solely to respond to your enquiry.</p><p>Insurance products are offered by their respective insurers and are subject to their terms and conditions.</p></div>
-<div class="cp"><span>Copyright © 2026 Nawab Care &amp; Cover.</span><span>WhatsApp &amp; Call: +91 7009000321</span></div>
+<div class="cp"><span>Copyright © 2026 Nawab Care &amp; Cover.</span><span>WhatsApp &amp; Call: +91 7009000321</span><span class="dv">Developed &amp; Designed by <a href="https://www.zalingatech.com" target="_blank" rel="noopener">Zalinga Technologies</a></span></div>
 </div></footer>
 
 <a class="fab" href="https://wa.me/917009000321" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11 19.800L3 29l6.400-2A13 13 0 1 0 16 3zm0 2.400A10.600 10.600 0 1 1 9.900 24.700l-.5-.3-3.700 1.100 1.200-3.600-.3-.5A10.600 10.600 0 0 1 16 5.400zm-4.200 4.800c-.3 0-.7.100-1 .5-.4.400-1.300 1.300-1.300 3.100s1.300 3.600 1.500 3.800c.2.300 2.600 4.100 6.400 5.600 3.100 1.200 3.800 1 4.400.9.700-.1 2.200-.9 2.500-1.800.3-.9.300-1.600.2-1.800-.1-.2-.3-.3-.7-.5l-2.300-1.100c-.3-.1-.6-.2-.8.200l-1 1.200c-.2.200-.4.300-.7.100-.4-.2-1.500-.5-2.800-1.700-1-.9-1.700-2-1.900-2.400-.2-.4 0-.5.200-.7l.5-.6c.2-.2.200-.4.400-.6.100-.3.100-.5 0-.7l-1-2.400c-.3-.6-.5-.5-.8-.5z"/></svg></a>
@@ -249,6 +274,14 @@ if(!ok){var b=f.querySelector('.bad');if(b)b.focus();return}
 var pc=f.querySelector('input[name=pc]:checked').value,r=ms.value.trim()||'Not specified';
 wa('Hello Manjot Singh,\n\nI am interested in your services.\n\nName: '+n+'\nMobile: '+m+'\nService: '+s+'\nRequirement: '+r+'\nPreferred contact: '+pc+'\n\nPlease contact me regarding this enquiry.\n\nThank you.');
 });
+/* 3D tilt */
+if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+document.querySelectorAll('.card,.w,.photo').forEach(function(el){
+el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transition='transform .1s';el.style.transform='perspective(900px) rotateX('+(-y*12)+'deg) rotateY('+(x*14)+'deg) translateY(-6px)'});
+el.addEventListener('pointerleave',function(){el.style.transition='transform .5s';el.style.transform=''})});
+var hr=document.querySelector('.hero'),st=document.querySelector('.stage');
+hr.addEventListener('pointermove',function(e){var r=hr.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;st.classList.add('ctl');st.style.transform='rotateX('+(8-y*22)+'deg) rotateY('+(-12+x*30)+'deg)'});
+hr.addEventListener('pointerleave',function(){st.classList.remove('ctl');st.style.transform=''})}
 </script>
 </body>
 </html>
