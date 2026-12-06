@@ -9,7 +9,7 @@ Key facts:
 - Premiums, policy terms and eligibility are set by the respective insurers; the website does not quote prices.
 
 ## Pages
-- [Home, services, FAQ and enquiry form](https://YOUR-DOMAIN.com/): full site content on one page
+- [Home, services, FAQ and enquiry form](https://nawabcareandcover.vercel.app/): full site content on one page
 
 ## Insurance services
 Health Insurance, Life Insurance, Car Insurance, Bike Insurance, Commercial Vehicle Insurance, Travel Insurance, Business Insurance, Insurance Renewal & Assistance.
